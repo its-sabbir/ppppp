@@ -1,0 +1,70 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+.container{
+    width: 1320px;
+    margin: 0 auto;
+    
+}
+
+.mainparent {
+    background-color: aqua;
+    justify-content: space-between;
+
+
+}
+
+.parent {
+    display: flex;
+    justify-content: space-between;
+    height: 60px;
+    align-items: center;
+    
+
+
+}
+span{
+    font-size: 30px;
+}
+button{
+    padding: 10px 20px;
+}
+ul {
+    display: flex;
+    list-style-type: none;
+}
+
+ul li {
+    padding: 0 10px;
+
+}
+.banner{
+    background-image: url(download.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding: 250px 0 ;
+}
+.overlay{
+    text-align: center;
+}
+.expsection{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+.parentcard{
+    display: flex;
+    justify-content: space-between;
+}
+.card{
+    width: 350px;
+   background-color: gray;
+    padding: 20px;  
+    border-radius: 8px;
+   
+}
